@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cube Timer — 3×3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <div class="brand">CUBE<span>TIMER</span></div>
+        <div class="subtitle">3×3 Speedcubing timer</div>
+      </div>
+      <span class="pill">3×3 × 3</span>
+    </header>
+
+    <section class="panel scramble-panel">
+      <div class="section-head">
+        <span class="eyebrow">ТЕКУЩИЙ СКРАМБЛ</span>
+        <span class="pill" id="scramble-number">#1</span>
+      </div>
+      <div class="scramble" id="scramble">Генерация...</div>
+      <div class="actions">
+        <button class="primary" id="new-scramble">↻ Новый скрамбл</button>
+        <button id="copy-scramble">Копировать</button>
+      </div>
+    </section>
+
+    <section class="panel timer-panel">
+      <div class="section-head">
+        <span class="eyebrow">ТАЙМЕР</span>
+        <span class="pill" id="timer-status">ГОТОВ</span>
+      </div>
+      <div class="clock" id="clock">0.00</div>
+      <p class="hint" id="hint">Пробел — удержание для старта · Пробел — стоп</p>
+      <button class="primary start-button" id="start-button">НАЧАТЬ СБОРКУ</button>
+      <div class="shortcuts">
+        <span class="pill">Пробел — старт / стоп</span>
+        <span class="pill">Esc — сброс</span>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="panel stat-card"><div class="muted">Сборки</div><strong id="count">0</strong></div>
+      <div class="panel stat-card"><div class="muted">Среднее</div><strong id="average">—</strong></div>
+      <div class="panel stat-card"><div class="muted">Лучшее</div><strong id="best">—</strong></div>
+    </section>
+
+    <section class="panel history-panel">
+      <div class="section-head">
+        <h2>История сборок</h2>
+        <button class="small-button" id="clear-history">Очистить</button>
+      </div>
+      <div id="history" class="history-empty">Пока нет сборок. Время появится здесь после первой сборки.</div>
+    </section>
+    <footer>Cube Timer · 3×3 Standard · История хранится в этом браузере</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
